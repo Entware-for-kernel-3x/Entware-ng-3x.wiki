@@ -33,13 +33,10 @@ General installation scripts are here
 
 Packages lists:
 
-http://entware-3x.zyxmon.org/binaries/armv5/Packages.html
-
-http://entware-3x.zyxmon.org/binaries/armv7/Packages.html
-
-http://entware-3x.zyxmon.org/binaries/mipsel/Packages.html
-
-http://entware-3x.zyxmon.org/binaries/x86/Packages.html
+(armv5) http://entware-3x.zyxmon.org/binaries/armv5/Packages.html
+(armv7) http://entware-3x.zyxmon.org/binaries/armv7/Packages.html
+(mipsel) http://entware-3x.zyxmon.org/binaries/mipsel/Packages.html
+(x64) http://entware-3x.zyxmon.org/binaries/x86/Packages.html
 
 ---
 
