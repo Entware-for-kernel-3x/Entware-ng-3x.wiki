@@ -15,4 +15,4 @@ We call alternative Entware installation the case when /opt/etc/passwd and /opt/
 
 There are two ssh servers in Entware - dropbear and openssh. Dropbear is installed by `opkg install dropbear` command. You need to edit `/opt/etc/init.d/S51dropbear` startup script and change the line `ARGS="-p 22 -a"` to `ARGS="-p 2222 -a"` to make dropbear ssh port different from the system's one. Openssh is installed by `opkg install openssh-server` command. You need to run more commands: `ssh-keygen -A` to generate keys and `adduser -h /opt/tmp -s /opt/bin/false -D -H sshd` to add sshd user. You also need to edit `/opt/etc/ssh/sshd_config` file and change the lines `#Port 22` to `Port 2222` and `#PermitRootLogin prohibit-password` to `PermitRootLogin yes` to alow root logins.
 
-ssh servers start when your device reboot automatically. To start dropbear or openssh server for the first time use `/opt/etc/init.d/S51dropbear start` or `/opt/etc/init.d/S40sshd start`  command.
+ssh servers start automatically when your device reboots. To start dropbear or openssh server for the first time use `/opt/etc/init.d/S51dropbear start` or `/opt/etc/init.d/S40sshd start`  command.
