@@ -1,0 +1,12 @@
+Please read [[General installation notes|General installation notes]] before reading this article.
+
+Entware-3x can be installed using QPKG file. Please remove Optware, Entware-ng, Entware.arm if it is currently installed. Entware cannot be used simultaneously with Optware or previous Entware versions.
+
+Download [this package]( http://entware-3x.zyxmon.org/binaries/other/Entware-3x_0.98std.qpkg) for standard installation or хершы package]( http://entware-3x.zyxmon.org/binaries/other/Entware-3x_0.98alt.qpkg) for alternative installation.
+
+This package autodetects NAS platform and deploys appropriate Entware binaries. Following platforms are supported:
+* armv5 (x19),
+* armv7 (x31, x41 - models x31/x31+),
+* x86-64.
+
+It is recommended to install Entware ssh server for alternative installation.
