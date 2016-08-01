@@ -13,6 +13,36 @@ We call alternative Entware installation the case when /opt/etc/passwd and /opt/
 
 ---
 
+General installation scripts are here
+
+(armv5,std) - http://entware-3x.zyxmon.org/binaries/armv5/installer/install_std.sh
+
+(armv5,alt) - http://entware-3x.zyxmon.org/binaries/armv5/installer/install_alt.sh
+
+(armv7,std) - http://entware-3x.zyxmon.org/binaries/armv7/installer/install_std.sh
+
+(armv7,alt) - http://entware-3x.zyxmon.org/binaries/armv7/installer/install_alt.sh
+
+(mipsel,std) - http://entware-3x.zyxmon.org/binaries/mipsel/installer/install_std.sh
+
+(mipsel,alt) - http://entware-3x.zyxmon.org/binaries/mipsel/installer/install_alt.sh
+
+(x64,std) - http://entware-3x.zyxmon.org/binaries/x64/installer/install_std.sh
+
+(x64,alt) - http://entware-3x.zyxmon.org/binaries/x64/installer/install_alt.sh
+
+Packages lists:
+
+http://entware-3x.zyxmon.org/binaries/armv5/Packages.html
+
+http://entware-3x.zyxmon.org/binaries/armv7/Packages.html
+
+http://entware-3x.zyxmon.org/binaries/mipsel/Packages.html
+
+http://entware-3x.zyxmon.org/binaries/x86/Packages.html
+
+---
+
 There are two ssh servers in Entware - dropbear and openssh. Dropbear is installed by `opkg install dropbear` command. You need to edit `/opt/etc/init.d/S51dropbear` startup script and change the line `ARGS="-p 22 -a"` to `ARGS="-p 2222 -a"` to make dropbear ssh port different from the system's one. Openssh is installed by `opkg install openssh-server` command. You need to run more commands: `ssh-keygen -A` to generate keys and `adduser -h /opt/tmp -s /opt/bin/false -D -H sshd` to add sshd user. You also need to edit `/opt/etc/ssh/sshd_config` file and change the lines `#Port 22` to `Port 2222` and `#PermitRootLogin prohibit-password` to `PermitRootLogin yes` to alow root logins.
 
 ssh servers start automatically when your device reboots. To start dropbear or openssh server for the first time use `/opt/etc/init.d/S51dropbear start` or `/opt/etc/init.d/S40sshd start`  command.
