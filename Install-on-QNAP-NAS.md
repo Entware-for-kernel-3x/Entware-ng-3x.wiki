@@ -1,6 +1,6 @@
 Please read [[General installation notes|General installation notes]] before reading this article.
 
-Entware-3x can be installed using QPKG file. Please remove Optware, Entware-ng, Entware.arm if it is currently installed. Entware cannot be used simultaneously with Optware or previous Entware versions.
+Entware-3x can be installed using QPKG file. Please remove Optware, Entware-ng, Entware.arm if it is currently installed. Entware-3x cannot be used simultaneously with Optware or previous Entware versions.
 
 Download [this package]( http://entware-3x.zyxmon.org/binaries/other/Entware-3x_0.98std.qpkg) for standard installation or [this package]( http://entware-3x.zyxmon.org/binaries/other/Entware-3x_0.98alt.qpkg) for alternative installation.
 
