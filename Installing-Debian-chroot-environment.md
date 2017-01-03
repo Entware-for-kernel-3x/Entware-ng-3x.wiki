@@ -4,17 +4,17 @@ Prerequisites - your device needs internet connection and the latest busybox pac
 The installation time varies from 5 minutes on Intel Atom NAS TO 25 minutes on armv5 device.
 
 # Installation
-1. Update your entware packages list and packages
+1 Update your entware packages list and packages
 
 ```
 opkg update
 opkg upgrade
 ```
 
-2. Install debootstrap and optionally edit scripts
+2 Install debootstrap and optionally edit scripts
 
 ```
 opkg install debootstrap
 ```
 
-You can edit `/opt/bin/install-debian` script and change the mirror site and codename. If you have armv7 device with hardware floating point support it is recommended to change `ARCH=armel` to `ARCH=armhf`. You can also edit `/opt/etc/init.d/S99debian` and make your storages available to debian environment as supposed in comments in start function. 
+You can edit `/opt/bin/install-debian` script and change the mirror site and codename. If you have armv7 device with hardware floating point support it is recommended to change `ARCH=armel` to `ARCH=armhf`. You can also edit `/opt/etc/init.d/S99debian` script and make your storages available to debian environment as is supposed in comments in start function. 
