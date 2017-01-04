@@ -34,7 +34,7 @@ If the installation is successful, finish it in debian environment.
 start-debian
 ```
 
-Еры first thing to do in debian is to set root passwd with `passwd` command and to update packages list with `apt-get update`. It is also recommended to install and set locales and set timezone with.
+The first thing to do in debian is to set root passwd with `passwd` command and to update packages list with `apt-get update`. It is also recommended to install and set locales and set timezone with.
 
 ```
 apt-get install locales
@@ -43,3 +43,6 @@ dpkg-reconfigure tzdata
 ```
 
 That is all. You can leave debian environment with `exit` command. `S99debian` script will be startet automatically on next device reboot.
+
+# Debian services
+Starting debian services automatically on package installation is disabled. You can start them manually in debian environment or place them in `/opt/debian/chroot-services.list` file one per line (use the file names in `/etc/init.d`). Services in `/opt/debian/chroot-services.list` will be started automatically by `/opt/etc/init.d/S99debian` script that is started by entware.
