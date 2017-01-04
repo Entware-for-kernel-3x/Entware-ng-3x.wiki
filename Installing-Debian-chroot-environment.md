@@ -45,4 +45,4 @@ dpkg-reconfigure tzdata
 That is all. You can leave debian environment with `exit` command. `S99debian` script will be startet automatically on next device reboot.
 
 # Debian services
-Starting debian services automatically on package installation is disabled. You can start them manually in debian environment or place them in `/opt/debian/chroot-services.list` file one per line (use the file names in `/etc/init.d`). Services in `/opt/debian/chroot-services.list` will be started automatically by `/opt/etc/init.d/S99debian` script that is started by entware.
+Starting debian services automatically on package installation is disabled. You can start them manually in debian environment or place them in `/opt/debian/chroot-services.list` file one per line (use the file names from debian's `/etc/init.d`). Services in `/opt/debian/chroot-services.list` will be started automatically by `/opt/etc/init.d/S99debian` script that is started by entware.
