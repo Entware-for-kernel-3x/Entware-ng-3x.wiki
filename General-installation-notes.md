@@ -39,7 +39,8 @@ Packages lists:
 
 (mipsel) http://entware-3x.zyxmon.org/binaries/mipsel/Packages.html
 
-(x64) http://entware-3x.zyxmon.org/binaries/x86/Packages.html
+(x64) http://entware-3x.zyxmon.org/binaries/x64/Packages.html
+
 
 ---
 
