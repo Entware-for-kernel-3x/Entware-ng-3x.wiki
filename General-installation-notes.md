@@ -27,6 +27,10 @@ General installation scripts are here
 
 (mipsel,alt) - http://entware-3x.zyxmon.org/binaries/mipsel/installer/install_alt.sh
 
+(mips,std) - http://entware-3x.zyxmon.org/binaries/mips/installer/install_std.sh
+
+(mips,alt) - http://entware-3x.zyxmon.org/binaries/mips/installer/install_alt.sh
+
 (x64,std) - http://entware-3x.zyxmon.org/binaries/x64/installer/install_std.sh
 
 (x64,alt) - http://entware-3x.zyxmon.org/binaries/x64/installer/install_alt.sh
@@ -38,6 +42,8 @@ Packages lists:
 (armv7) http://entware-3x.zyxmon.org/binaries/armv7/Packages.html
 
 (mipsel) http://entware-3x.zyxmon.org/binaries/mipsel/Packages.html
+
+(mips) http://entware-3x.zyxmon.org/binaries/mips/Packages.html
 
 (x64) http://entware-3x.zyxmon.org/binaries/x64/Packages.html
 
